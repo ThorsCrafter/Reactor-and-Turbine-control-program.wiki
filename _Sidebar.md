@@ -1,3 +1,3 @@
 ### Language
 * [[English|Home]]
-* German/Deutsch
+* [[German/Deutsch|de:Home]]
