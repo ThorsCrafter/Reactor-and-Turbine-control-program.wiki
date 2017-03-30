@@ -1,5 +1,5 @@
 # Home
-Welcome to the Reactor andT urbine control program wiki!
+Welcome to the Reactor and Turbine control program wiki!
 You can find all kinds of different informations here. From how to use the program up to helping me developing it.
 
 
