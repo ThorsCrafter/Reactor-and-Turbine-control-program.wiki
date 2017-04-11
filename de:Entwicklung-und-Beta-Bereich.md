@@ -1,0 +1,1 @@
+Infos zur Entwicklung des Programms, Beta-Tests und mehr.
