@@ -1,0 +1,1 @@
+Alle Optionen, die einstellbar sind.
