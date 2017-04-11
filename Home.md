@@ -6,7 +6,7 @@ You can find all kinds of different informations here. From how to use the progr
 
 ## Content
 
-### Main Area
+### [[Main Area|Home]]
 * [[Installation|en:Installation]]
 * [[The Main Menu|en:Main Menu]]
 * [[Options|en:Options]]
