@@ -6,5 +6,21 @@ _Hinweis: Jegliche Kommunikation auf Github findet ausschließlich in Englisch s
 Danke!_
 
 ***
+## Inhalt
+
+### [[Hauptbereich|de:Home]]
+* [[Installation|de:Installation]]
+* [[Das Hauptmenü|de:Hauptmenü]]
+* [[Optionen|de:Optionen]]
+* [[Der Reaktormodus|de:Reaktormodus]]
+* [[Der Turbinenmodus|de:Turbinenmodus]]
+
+### [[Entwicklung und Beta Bereich|de:Entwicklung und Beta Bereich]]
+* [[Betas installieren|de:dev:Installation]]
+* [[Bugs behandeln|de:dev:Bugs behandeln]]
+* [[Die Entwicklung unterstützen|de:dev:Die Entwicklung unterstützen]]
+
+
+***
 
 _Am Wiki wird derzeit noch gearbeitet. Hilfe ist immer gern gesehen._
