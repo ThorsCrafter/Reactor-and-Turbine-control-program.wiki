@@ -13,7 +13,7 @@ You can find all kinds of different informations here. From how to use the progr
 * [[Reactor Mode|en:Reactor Mode]]
 * [[Turbine Mode|en:Turbine Mode]]
 
-### [[Developent / Beta Area|en:Development Beta Area]]
+### [[Development / Beta Area|en:Development Beta Area]]
 
 ***
 
